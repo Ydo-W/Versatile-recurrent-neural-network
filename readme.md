@@ -27,6 +27,8 @@ The results will be stored in ```../results/```.
 * Run ```python evaluate.py``` to obtain the 
 quantitative evaluations.
 
+See the [third-party motion deblurring leaderboard](https://deblurring.io/benchmarks.html) for VRNN benchmark results.
+
 #### Training
 * Run ```python train.py``` to perform training 
 with the default setting on the training data in 
